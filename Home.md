@@ -1,1 +1,1 @@
-Welcome to the SCU eCampus API wiki!
+To be completed soon
